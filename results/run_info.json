@@ -39,7 +39,7 @@
     "api": "http://127.0.0.1:11434/api/chat",
     "temperature": 0,
     "num_predict": 1,
-    "seed": 42,
+    "seed": 43,
     "logprobs": true,
     "top_logprobs": 20,
     "score": "P(Yes) / (P(Yes) + P(No)) over the first-token top-20 logprobs; 1.0 if both missing",

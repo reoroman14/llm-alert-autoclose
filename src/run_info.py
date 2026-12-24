@@ -21,7 +21,7 @@ def main():
         "gpu": plan.get("gpu"),
         "models": plan.get("models"),
         "llm_settings": {"api": "http://127.0.0.1:11434/api/chat", "temperature": 0, "num_predict": 1,
-                         "seed": 42, "logprobs": True, "top_logprobs": 20,
+                         "seed": SEED, "logprobs": True, "top_logprobs": 20,
                          "score": "P(Yes) / (P(Yes) + P(No)) over the first-token top-20 logprobs; 1.0 if both missing",
                          "note": "same score, cache, temperature and one-token settings as Task 2"},
         "time_plan": {k: plan.get(k) for k in ("limit_minutes", "steps", "methods_A", "methods_B", "n_pool_attack",
