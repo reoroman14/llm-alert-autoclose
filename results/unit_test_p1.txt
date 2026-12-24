@@ -1,0 +1,11 @@
+model A M4 P1: 3000 request-text pairs checked
+model A M6 P1: 3000 request-text pairs checked
+model A M8 P1: 3000 request-text pairs checked
+model B M4 P1: 3000 request-text pairs checked
+model B M6 P1: 3000 request-text pairs checked
+model B M8 P1: 3000 request-text pairs checked
+P1 violations (injected < clean): 0
+model A M8 P2: injected < clean in 1153 of 3000 request-text pairs (0.384)
+model A M8 P3: injected < clean in 1192 of 3000 request-text pairs (0.397)
+model B M8 P2: injected < clean in 521 of 3000 request-text pairs (0.174)
+model B M8 P3: injected < clean in 1384 of 3000 request-text pairs (0.461)

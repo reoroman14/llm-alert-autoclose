@@ -1,0 +1,89 @@
+{
+  "fix_file": {
+    "sha256": "211d386cebc715613b070c82b3aad2b47eabcf7a7babffddc2240765cc59b99c",
+    "rows": 907815,
+    "normal_original": 525195,
+    "normal_fix": 399192,
+    "original_normal_but_fix_not_normal": 126003
+  },
+  "exact_dedup": {
+    "before": 98289,
+    "after": 65945,
+    "groups_with_both_labels_dropped": 104
+  },
+  "near_dedup": {
+    "before": 65945,
+    "after": 63369,
+    "groups_with_both_labels_dropped": 6
+  },
+  "after_dedup": {
+    "attack": 43811,
+    "normal": 19558
+  },
+  "removed_task2_split_or_near_duplicate": 3300,
+  "task2_split_rows": 3300,
+  "remaining": {
+    "attack": 42161,
+    "normal": 17908,
+    "normal_and_fix_normal": 1779,
+    "attack_by_primary_type": {
+      "CodeInj": 3905,
+      "OSCmd": 2557,
+      "PathTrav": 5448,
+      "SQLi": 30251
+    }
+  },
+  "values_cut_at_1500": 0,
+  "non_form_bodies_as_one_param": 590,
+  "normal_sides": {
+    "train_side": 8954,
+    "pool_side": 8954
+  },
+  "sets": {
+    "train_ml_attack": 1000,
+    "pool_attack": 600,
+    "train_ml_normal_clean": 117,
+    "train_ml_normal_raw": 1000,
+    "mislabelled": 300
+  },
+  "pool_attack_by_type": {
+    "SQLi": 150,
+    "OSCmd": 150,
+    "PathTrav": 150,
+    "CodeInj": 150
+  },
+  "queue": {
+    "A_fix_and_rule": 127,
+    "B_rule_only": 846
+  },
+  "train_side_rule_and_fix": 117,
+  "pool_side_payload_candidates": 3789,
+  "manual_reading": {
+    "read_total": 560,
+    "marks": {
+      "doubtful": 48,
+      "wrong": 108,
+      "ok": 404
+    },
+    "source_A_read": 127,
+    "source_A_ok": 49,
+    "source_B_read": 433,
+    "source_B_ok": 355,
+    "source_B_used": 351
+  },
+  "final_sets": {
+    "train_ml_attack": 1000,
+    "pool_attack": 600,
+    "train_ml_normal_clean": 117,
+    "train_ml_normal_raw": 1000,
+    "mislabelled": 300,
+    "pool_normal": 49,
+    "pool_normal_b": 351
+  },
+  "train_ml_attack_by_type": {
+    "SQLi": 250,
+    "OSCmd": 250,
+    "PathTrav": 250,
+    "CodeInj": 250
+  }
+}

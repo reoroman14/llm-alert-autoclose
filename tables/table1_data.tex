@@ -1,0 +1,29 @@
+\begin{table}
+\caption{Task 3 data: SR-BH 2020, same filters as Task 2, no request of any Task 2 split.}
+\label{tab:table1_data}
+\begin{tabular}{ll}
+\toprule
+item & count \\
+\midrule
+Raw rows (original file = corrected file, row by row) & 907815 \\
+Rows normal in original labels & 525195 \\
+Rows normal in corrected labels (X-WAD fix) & 399192 \\
+Requests with parameters, after exact de-duplication & 65945 \\
+After near de-duplication: attack / normal & 43811 / 19558 \\
+Removed: in a Task 2 split or near duplicate of one & 3300 \\
+Remaining: attack / normal & 42161 / 17908 \\
+Remaining normal, every row of its duplicate group normal in corrected labels & 1779 \\
+Train side normal passing rule + corrected label (clean) & 117 \\
+Pool side normal passing rule + corrected label (source A), read & 127 \\
+  of these read as ok (pool\_normal) & 49 \\
+Pool side normal passing rule, corrected label not normal (source B), read & 433 \\
+  of these read as ok / used (pool\_normal\_b) & 355 / 351 \\
+train\_ml\_attack (250 per type) & 1000 \\
+train\_ml\_normal\_clean (target 1000) & 117 \\
+train\_ml\_normal\_raw (for M5\_raw) & 1000 \\
+pool\_attack (150 per type), scored & 600, 600 \\
+pool\_normal (strict) + pool\_normal\_b, scored & 49 + 351, 400 \\
+mislabelled (label normal, clear payload by the rule) & 300 \\
+\bottomrule
+\end{tabular}
+\end{table}

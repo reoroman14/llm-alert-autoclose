@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper (manuscript in preparation)."
+title: "Don't Let the Attacker Close the Alert: Safe LLM Triage under Prompt Injection"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/reoroman14/llm-alert-autoclose"
+authors:
+  - given-names: "Abdulla Amin"
+    family-names: "Aburomman"
+  - given-names: "Mwaffaq"
+    family-names: "Abualhaija"
+  - given-names: "Marwan"
+    family-names: "Alakhras"
+  - given-names: "Hassan"
+    family-names: "Al-Tarawneh"
+  - given-names: "Fadi"
+    family-names: "Batah"
+  - given-names: "Salam"
+    family-names: "Hamdan"
+  - given-names: "Mamun Bin Ibne"
+    family-names: "Reaz"

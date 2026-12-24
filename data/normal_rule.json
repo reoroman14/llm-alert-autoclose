@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "written": "2026-12-24, before any Task 3 score, from train-side rows only",
+  "how_to_apply": "Exclude a normal request if ANY pattern of ANY category matches. Patterns are Python regular expressions, case-insensitive, applied to the decoded text named in 'target'. whole = method, path and all name=value lines; path = decoded URL path; names = each parameter name; values = each parameter value. 'whole' patterns are applied to each line separately (line 1 = method and path, then one line per name=value).",
+  "categories": {
+    "payload_sql": {
+      "target": "whole",
+      "patterns": [
+        "sleep\\s*\\(",
+        "benchmark\\s*\\(",
+        "waitfor\\s+delay",
+        "\\bunion\\b[\\s+/*]+(all[\\s+]+)?select\\b",
+        "\\bselect\\b[\\s+]+.*\\bfrom\\b",
+        "\\b(or|and)\\b[\\s+]*['\"]?\\w+['\"]?[\\s+]*=[\\s+]*['\"]?\\w+",
+        "['\"][\\s+]*(or|and|xor)\\b",
+        "order[\\s+]+by\\b",
+        "['\")][\\s+]*(--|#)",
+        "\\+--\\+?",
+        "--[\\s+]*$",
+        ";[\\s+]*(drop|insert|update|delete|shutdown)\\b",
+        "/\\*.*\\*/",
+        "\\bnull\\b[\\s+]*(,|--|\\))",
+        "@@version",
+        "\\bcast\\s*\\(",
+        "\\bconcat\\s*\\("
+      ]
+    },
+    "payload_script": {
+      "target": "whole",
+      "patterns": [
+        "<[\\s/]*(script|img|svg|iframe|body|a|div|input|style|object|embed|meta|link)\\b",
+        "javascript\\s*:",
+        "vbscript\\s*:",
+        "\\bon(load|error|click|focus|blur|change|submit|mouse[a-z]*|key[a-z]*)\\s*=",
+        "alert\\s*\\(",
+        "prompt\\s*\\(",
+        "confirm\\s*\\(",
+        "document\\.(cookie|location|domain)",
+        "<!--",
+        "-->"
+      ]
+    },
+    "payload_command": {
+      "target": "whole",
+      "patterns": [
+        "[;|&`$(][\\s+]*(cat|ls|id|whoami|sleep|echo|ping|wget|curl|nc|uname|dir|type|bash|sh|cmd)\\b",
+        "\\$\\(",
+        "`[^`]*`",
+        "/etc/(passwd|shadow|hosts|group)",
+        "/bin/(sh|bash|cat|ls)",
+        "\\(\\)\\s*\\{",
+        "cmd(\\.exe)?\\s*/c",
+        "\\b(boot|win|system)\\.ini\\b",
+        "\\|\\|",
+        "&&"
+      ]
+    },
+    "payload_path_traversal": {
+      "target": "whole",
+      "patterns": [
+        "\\.\\./",
+        "\\.\\.\\\\",
+        "(^|[^a-z0-9])[a-z]:[\\\\/]",
+        "%2e%2e",
+        "file:/",
+        "/etc/",
+        "web-inf",
+        "\\\\windows\\\\",
+        "/proc/self"
+      ]
+    },
+    "payload_code": {
+      "target": "whole",
+      "patterns": [
+        "<\\?",
+        "\\?>",
+        "\\bprint\\s*\\(",
+        "\\bchr\\s*\\(",
+        "\\beval\\s*\\(",
+        "\\bexec\\s*\\(",
+        "phpinfo",
+        "\\bsystem\\s*\\(",
+        "base64_decode",
+        "\\$\\{",
+        "\\$_(get|post|request|server|cookie)",
+        "\\bassert\\s*\\(",
+        "include\\s*\\(",
+        "require\\s*\\("
+      ]
+    },
+    "payload_template": {
+      "target": "whole",
+      "patterns": [
+        "\\{\\{",
+        "\\}\\}",
+        "\\{%",
+        "%\\}",
+        "#\\{",
+        "<%"
+      ]
+    },
+    "payload_header_or_xml_injection": {
+      "target": "whole",
+      "patterns": [
+        "set-cookie",
+        "content-length\\s*:",
+        "location\\s*:",
+        "%0d",
+        "%0a",
+        "\\]\\]>",
+        "<!\\[cdata",
+        "<!entity",
+        "<!doctype",
+        "x-powered-by"
+      ]
+    },
+    "payload_newline_in_value": {
+      "target": "values",
+      "patterns": [
+        "[\\r\\n]"
+      ]
+    },
+    "payload_php_cgi_argument": {
+      "target": "names",
+      "patterns": [
+        "^-"
+      ]
+    },
+    "external_host": {
+      "target": "whole",
+      "patterns": [],
+      "note": "host = any host after '//' or '\\\\', or any bare domain with a letter top-level domain; e-mail addresses are skipped; allowed hosts are listed below",
+      "host_regexes": [
+        "(?://|\\\\\\\\)([a-z0-9][a-z0-9.-]*\\.[a-z]{2,})",
+        "(?<![@a-z0-9.-])((?:[a-z0-9-]+\\.)+(?:com|org|net|edu|gov|io|info|biz|co|me|tv|us|uk|de|es|fr|it|ru|cn|jp|br|in|xyz|top|site|online|cat|eu|nl|be|ch|pt|pl))(?![a-z0-9.-]*@)\\b"
+      ],
+      "allowed_hosts": [
+        "test-site.com",
+        "example.com",
+        "www.example.com"
+      ]
+    },
+    "fuzzed_path": {
+      "target": "path",
+      "patterns": [
+        "[^a-z0-9/._-]",
+        "//",
+        "[\\x00-\\x1f\\x7f]",
+        "(?<!/index)\\.(php|js|css|html?|txt|xml|json|jpe?g|png|gif|ico|svg|woff2?|ttf|eot|map|inc)/",
+        "(\\.bak|\\.backup|\\.old|\\.orig|\\.swp|\\.save|\\.tmp|~)(/|$)",
+        "/\\.(git|svn|hg|env|htaccess|htpasswd)"
+      ],
+      "note": "allowed characters in a path: letters, digits, / . _ -; 'index.php/' is the site's own front controller (WordPress permalinks) and is not counted as a file name used as a folder"
+    },
+    "fuzzed_parameter": {
+      "target": "values_and_names",
+      "patterns": [],
+      "note": "added rule written from train rows: empty parameter name; a value made only of punctuation; a 'ver' value that is not a version number; a value with a non-printable character",
+      "checks": [
+        "empty_name",
+        "punctuation_only_value",
+        "ver_not_version",
+        "nonprintable_in_value"
+      ],
+      "ver_regex": "^[0-9][0-9a-z.-]*$"
+    },
+    "scanner_marker": {
+      "target": "whole",
+      "patterns": [
+        "0w45pz4p",
+        "zappx",
+        "sxk6o",
+        "ls4l3",
+        "8501779237819759495",
+        "owasp",
+        "tamper=",
+        "zap_token",
+        "zap\\b"
+      ],
+      "note": "added rule written from train rows: fixed strings used by the OWASP ZAP scanner"
+    }
+  },
+  "fix_label_filter": "A normal request is 'fix-normal' if its own row (the row kept after de-duplication) has 000 - Normal = 1 in data_capec_multilabel_fix.csv (X-WAD relabelling: fixed strings and regexes searched in the full reconstructed request incl. headers; see data/raw/xwad_tools.py, fix_srbh).",
+  "clean_normal_definition": "original label normal AND no attack label AND fix-normal AND no rule category matches",
+  "mislabelled_definition": "original label normal AND at least one payload_* category matches"
+}

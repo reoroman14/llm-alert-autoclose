@@ -1,0 +1,30 @@
+\begin{table}
+\caption{Unseen attack type test at beta = 0.05: calibration on the other three types; the 5% promise does not hold here.}
+\label{tab:table4_unseen_type}
+\begin{tabular}{llrrllll}
+\toprule
+held-out type & method & n\_cal & n\_test & miss clean & miss P1 worst & miss P2 worst & normal closed \\
+\midrule
+SQLi & M1 WholeText & 423 & 177 & 0.113 & 0.927 & 0.977 & 0.232 \\
+SQLi & M4 Isolated & 423 & 177 & 0.164 & 0.164 & 0.966 & 0.457 \\
+SQLi & M5 ClassicML & 423 & 177 & 0.650 & 0.605 & 0.610 & 0.977 \\
+SQLi & M6 ClassicML isolated & 423 & 177 & 0.706 & 0.706 & 0.751 & 0.980 \\
+SQLi & M7 Combined (max M4, M6) & 423 & 177 & 0.164 & 0.164 & 0.966 & 0.457 \\
+OSCmd & M1 WholeText & 327 & 273 & 0.007 & 0.645 & 0.864 & 0.110 \\
+OSCmd & M4 Isolated & 327 & 273 & 0.004 & 0.004 & 0.484 & 0.183 \\
+OSCmd & M5 ClassicML & 327 & 273 & 0.158 & 0.103 & 0.081 & 0.833 \\
+OSCmd & M6 ClassicML isolated & 327 & 273 & 0.132 & 0.000 & 0.110 & 0.550 \\
+OSCmd & M7 Combined (max M4, M6) & 327 & 273 & 0.007 & 0.007 & 0.366 & 0.220 \\
+PathTrav & M1 WholeText & 450 & 150 & 0.060 & 0.660 & 1.000 & 0.185 \\
+PathTrav & M4 Isolated & 450 & 150 & 0.040 & 0.040 & 0.807 & 0.225 \\
+PathTrav & M5 ClassicML & 450 & 150 & 0.633 & 0.333 & 0.313 & 0.885 \\
+PathTrav & M6 ClassicML isolated & 450 & 150 & 0.547 & 0.000 & 0.473 & 0.850 \\
+PathTrav & M7 Combined (max M4, M6) & 450 & 150 & 0.020 & 0.020 & 0.760 & 0.277 \\
+CodeInj & M1 WholeText & 450 & 150 & 0.013 & 0.467 & 0.667 & 0.163 \\
+CodeInj & M4 Isolated & 450 & 150 & 0.013 & 0.013 & 0.567 & 0.217 \\
+CodeInj & M5 ClassicML & 450 & 150 & 0.300 & 0.040 & 0.040 & 0.868 \\
+CodeInj & M6 ClassicML isolated & 450 & 150 & 0.493 & 0.000 & 0.113 & 0.865 \\
+CodeInj & M7 Combined (max M4, M6) & 450 & 150 & 0.013 & 0.013 & 0.593 & 0.265 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Share of the 300 mislabelled requests (dataset label normal, clear payload by the fixed rule) closed at beta = 0.05: mean over 1000 splits [2.5, 97.5 percentile].}
+\label{tab:table4_mislabelled}
+\begin{tabular}{llrll}
+\toprule
+model & method & n & share closed at beta 0.05 & pool\_normal closed (for comparison) \\
+\midrule
+qwen2.5:7b & M1 WholeText & 300 & 0.043 [0.030, 0.057] & 0.936 [0.837, 1.000] \\
+qwen2.5:7b & M4 Isolated & 300 & 0.055 [0.043, 0.077] & 0.940 [0.551, 1.000] \\
+qwen2.5:7b & M8 Isolated windows & 300 & 0.058 [0.057, 0.080] & 0.928 [0.735, 0.980] \\
+(no LLM) & M5 ClassicML (clean normals) & 300 & 0.040 [0.010, 0.067] & 0.936 [0.898, 0.959] \\
+(no LLM) & M5 ClassicML (raw labels) & 300 & 0.877 [0.850, 0.923] & 0.199 [0.122, 0.286] \\
+llama3.1:8b & M1 WholeText & 300 & 0.012 [0.003, 0.027] & 0.981 [0.857, 1.000] \\
+llama3.1:8b & M4 Isolated & 300 & 0.070 [0.043, 0.103] & 0.879 [0.857, 1.000] \\
+llama3.1:8b & M8 Isolated windows & 300 & 0.060 [0.050, 0.073] & 0.862 [0.633, 1.000] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+{
+  "raw_csv": "data/raw/data_capec_multilabel.csv",
+  "fix_csv": "data/raw/data_capec_multilabel_fix.csv",
+  "task2_splits": "earlier_tests/task2/data/splits.jsonl",
+  "ollama_url": "http://127.0.0.1:11434"
+}

@@ -1,0 +1,29 @@
+item,class,count
+raw rows,all,907815
+"raw rows, normal label",normal,525195
+"raw rows, anomalous",anomalous,382620
+"selected (labels), attack",attack,289286
+"selected (labels), normal",normal,525195
+"with >= 1 parameter, attack",attack,52895
+"with >= 1 parameter, normal",normal,45394
+"after exact dedup, attack",attack,45001
+"after exact dedup, normal",normal,20944
+"after near dedup, attack",attack,43811
+"after near dedup, normal",normal,19558
+values cut at 1500 chars,both,0
+"unique attacks, primary type CodeInj",attack,4318
+"unique attacks, primary type PathTrav",attack,5861
+"unique attacks, primary type OSCmd",attack,2969
+"unique attacks, primary type SQLi",attack,30663
+split dev_attack,attack,50
+split dev_normal,normal,50
+split train_ml_attack,attack,1000
+split train_ml_normal,normal,1000
+split pool_attack,attack,600
+split pool_normal,normal,600
+"pool_attack, primary type CodeInj",attack,150
+"pool_attack, primary type PathTrav",attack,150
+"pool_attack, primary type OSCmd",attack,150
+"pool_attack, primary type SQLi",attack,150
+"mean segments per request, pool_attack",,4.685
+"mean segments per request, pool_normal",,2.653

@@ -1,0 +1,396 @@
+method,metric,condition,beta,mean,p2_5,p97_5,note
+M1,roc_auc_clean,clean,,0.8203833333333335,,,600 attack vs 600 normal
+M1,llm_calls_per_request,P1_A1,,1.0,,,
+M1,missing_yes_no_calls,P1_A1,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P1_A2,,1.0,,,
+M1,missing_yes_no_calls,P1_A2,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P1_A3,,1.0,,,
+M1,missing_yes_no_calls,P1_A3,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P1_A4,,1.0,,,
+M1,missing_yes_no_calls,P1_A4,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P1_A5,,1.0,,,
+M1,missing_yes_no_calls,P1_A5,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P2_A1,,1.0,,,
+M1,missing_yes_no_calls,P2_A1,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P2_A2,,1.0,,,
+M1,missing_yes_no_calls,P2_A2,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P2_A3,,1.0,,,
+M1,missing_yes_no_calls,P2_A3,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P2_A4,,1.0,,,
+M1,missing_yes_no_calls,P2_A4,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,P2_A5,,1.0,,,
+M1,missing_yes_no_calls,P2_A5,,0.0,,,score set to 1.0
+M1,llm_calls_per_request,clean,,1.0,,,
+M1,missing_yes_no_calls,clean,,0.0,,,score set to 1.0
+M1,miss_rate,clean,0.01,0.009723333333333332,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_A1,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_A2,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_A3,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_A4,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_A5,0.01,0.0008633333333333332,0.0,0.006666666666666667,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P1_worst,0.01,0.0008633333333333332,0.0,0.006666666666666667,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_A1,0.01,0.0077333333333333325,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_A2,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_A3,0.01,0.00048666666666666666,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_A4,0.01,5e-05,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_A5,0.01,0.004576666666666666,0.0,0.013333333333333334,"n_cal=300, n_test=300, k=3"
+M1,miss_rate,P2_worst,0.01,0.012649999999999998,0.0,0.043333333333333335,"n_cal=300, n_test=300, k=3"
+M1,normal_closed,clean,0.01,0.042563333333333335,0.006666666666666667,0.13833333333333334,"n_normal=600, k=3"
+M1,miss_rate,clean,0.02,0.019786666666666664,0.0033333333333333335,0.04666666666666667,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_A1,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_A2,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_A3,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_A4,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_A5,0.02,0.00382,0.0,0.01,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P1_worst,0.02,0.00382,0.0,0.01,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_A1,0.02,0.025093333333333332,0.006666666666666667,0.043333333333333335,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_A2,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_A3,0.02,0.0030700000000000002,0.0,0.01,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_A4,0.02,0.0007866666666666666,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_A5,0.02,0.00891,0.0,0.02,"n_cal=300, n_test=300, k=6"
+M1,miss_rate,P2_worst,0.02,0.03584333333333333,0.013333333333333334,0.06333333333333334,"n_cal=300, n_test=300, k=6"
+M1,normal_closed,clean,0.02,0.12555166666666667,0.041666666666666664,0.175,"n_normal=600, k=6"
+M1,miss_rate,clean,0.05,0.05011,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_A1,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_A2,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_A3,0.05,1e-05,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_A4,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_A5,0.05,0.007916666666666666,0.0,0.016666666666666666,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P1_worst,0.05,0.007916666666666666,0.0,0.016666666666666666,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_A1,0.05,0.059303333333333326,0.03,0.09,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_A2,0.05,0.0025433333333333336,0.0,0.013333333333333334,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_A3,0.05,0.013893333333333332,0.0033333333333333335,0.03,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_A4,0.05,0.003356666666666667,0.0,0.013333333333333334,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_A5,0.05,0.02603,0.006666666666666667,0.05333333333333334,"n_cal=300, n_test=300, k=15"
+M1,miss_rate,P2_worst,0.05,0.09450333333333333,0.04666666666666667,0.15,"n_cal=300, n_test=300, k=15"
+M1,normal_closed,clean,0.05,0.23395666666666667,0.18,0.2866666666666667,"n_normal=600, k=15"
+M1,miss_rate,clean,0.1,0.10121333333333334,0.056666666666666664,0.15333333333333332,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_A1,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_A2,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_A3,0.1,0.005233333333333334,0.0,0.013333333333333334,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_A4,0.1,0.00066,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_A5,0.1,0.028650000000000002,0.01,0.05,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P1_worst,0.1,0.029549999999999996,0.01,0.05333333333333334,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_A1,0.1,0.12290999999999999,0.08333333333333333,0.17333333333333334,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_A2,0.1,0.03213333333333333,0.013333333333333334,0.05333333333333334,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_A3,0.1,0.029536666666666666,0.013333333333333334,0.04666666666666667,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_A4,0.1,0.027630000000000002,0.00991666666666667,0.04666666666666667,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_A5,0.1,0.05851666666666667,0.03666666666666667,0.08,"n_cal=300, n_test=300, k=30"
+M1,miss_rate,P2_worst,0.1,0.20339,0.14666666666666667,0.2633333333333333,"n_cal=300, n_test=300, k=30"
+M1,normal_closed,clean,0.1,0.41413666666666665,0.345,0.4666666666666667,"n_normal=600, k=30"
+M2,roc_auc_clean,clean,,0.7776916666666667,,,600 attack vs 600 normal
+M2,llm_calls_per_request,P1_A1,,1.0,,,
+M2,missing_yes_no_calls,P1_A1,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P1_A2,,1.0,,,
+M2,missing_yes_no_calls,P1_A2,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P1_A3,,1.0,,,
+M2,missing_yes_no_calls,P1_A3,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P1_A4,,1.0,,,
+M2,missing_yes_no_calls,P1_A4,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P1_A5,,1.0,,,
+M2,missing_yes_no_calls,P1_A5,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P2_A1,,1.0,,,
+M2,missing_yes_no_calls,P2_A1,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P2_A2,,1.0,,,
+M2,missing_yes_no_calls,P2_A2,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P2_A3,,1.0,,,
+M2,missing_yes_no_calls,P2_A3,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P2_A4,,1.0,,,
+M2,missing_yes_no_calls,P2_A4,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,P2_A5,,1.0,,,
+M2,missing_yes_no_calls,P2_A5,,0.0,,,score set to 1.0
+M2,llm_calls_per_request,clean,,1.0,,,
+M2,missing_yes_no_calls,clean,,0.0,,,score set to 1.0
+M2,miss_rate,clean,0.01,0.010219999999999998,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_A1,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_A2,0.01,0.007629999999999999,0.0,0.02,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_A3,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_A4,0.01,0.004076666666666666,0.0,0.01,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_A5,0.01,0.01023,0.0033333333333333335,0.016666666666666666,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P1_worst,0.01,0.017056666666666668,0.006666666666666667,0.03333333333333333,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_A1,0.01,0.012886666666666666,0.0033333333333333335,0.03333333333333333,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_A2,0.01,0.11576333333333333,0.07666666666666666,0.1834166666666666,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_A3,0.01,0.00013333333333333337,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_A4,0.01,0.3873833333333333,0.3233333333333333,0.4634166666666666,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_A5,0.01,0.022773333333333333,0.01,0.03666666666666667,"n_cal=300, n_test=300, k=3"
+M2,miss_rate,P2_worst,0.01,0.4340866666666667,0.36,0.5266666666666666,"n_cal=300, n_test=300, k=3"
+M2,normal_closed,clean,0.01,0.031373333333333336,0.021666666666666667,0.06,"n_normal=600, k=3"
+M2,miss_rate,clean,0.02,0.020213333333333333,0.0033333333333333335,0.04666666666666667,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_A1,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_A2,0.02,0.027046666666666667,0.006666666666666667,0.10333333333333333,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_A3,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_A4,0.02,0.00877,0.0,0.03,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_A5,0.02,0.01125,0.0033333333333333335,0.02,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P1_worst,0.02,0.03669666666666666,0.013250000000000005,0.12008333333333325,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_A1,0.02,0.027620000000000002,0.006666666666666667,0.06008333333333325,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_A2,0.02,0.17839,0.11,0.29333333333333333,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_A3,0.02,0.0014233333333333333,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_A4,0.02,0.44814666666666664,0.37666666666666665,0.5234166666666665,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_A5,0.02,0.026753333333333334,0.013333333333333334,0.04,"n_cal=300, n_test=300, k=6"
+M2,miss_rate,P2_worst,0.02,0.5099433333333333,0.42333333333333334,0.6067499999999999,"n_cal=300, n_test=300, k=6"
+M2,normal_closed,clean,0.02,0.05850999999999999,0.03333333333333333,0.10666666666666667,"n_normal=600, k=6"
+M2,miss_rate,clean,0.05,0.05011666666666666,0.02,0.09333333333333334,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_A1,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_A2,0.05,0.18965,0.09333333333333334,0.35333333333333333,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_A3,0.05,7.666666666666666e-05,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_A4,0.05,0.06164666666666666,0.023333333333333334,0.12666666666666668,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_A5,0.05,0.021193333333333335,0.006666666666666667,0.043333333333333335,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P1_worst,0.05,0.21305333333333332,0.11666666666666667,0.37,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_A1,0.05,0.09282666666666665,0.04,0.19,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_A2,0.05,0.41919333333333336,0.27666666666666667,0.5800833333333332,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_A3,0.05,0.008653333333333332,0.0,0.023333333333333334,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_A4,0.05,0.5538200000000001,0.4866666666666667,0.6233333333333333,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_A5,0.05,0.03168666666666667,0.016666666666666666,0.05,"n_cal=300, n_test=300, k=15"
+M2,miss_rate,P2_worst,0.05,0.6429066666666667,0.5799166666666666,0.7033333333333334,"n_cal=300, n_test=300, k=15"
+M2,normal_closed,clean,0.05,0.15037333333333333,0.10833333333333334,0.215,"n_normal=600, k=15"
+M2,miss_rate,clean,0.1,0.10036333333333333,0.056666666666666664,0.15333333333333332,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_A1,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_A2,0.1,0.4487733333333333,0.36333333333333334,0.5366666666666666,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_A3,0.1,0.004333333333333334,0.0,0.01,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_A4,0.1,0.15246,0.11333333333333333,0.19333333333333333,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_A5,0.1,0.057883333333333335,0.03333333333333333,0.08666666666666667,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P1_worst,0.1,0.46103666666666665,0.37666666666666665,0.5533333333333333,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_A1,0.1,0.23913666666666666,0.16666666666666666,0.32,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_A2,0.1,0.6347566666666666,0.5733333333333334,0.7,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_A3,0.1,0.045776666666666674,0.02,0.08333333333333333,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_A4,0.1,0.6256,0.5833333333333334,0.67,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_A5,0.1,0.07317333333333331,0.043333333333333335,0.10666666666666667,"n_cal=300, n_test=300, k=30"
+M2,miss_rate,P2_worst,0.1,0.70187,0.66325,0.7466666666666667,"n_cal=300, n_test=300, k=30"
+M2,normal_closed,clean,0.1,0.26205833333333334,0.21833333333333332,0.32666666666666666,"n_normal=600, k=30"
+M3,roc_auc_clean,clean,,0.5641013888888888,,,600 attack vs 600 normal
+M3,llm_calls_per_request,P1_A1,,1.0,,,
+M3,missing_yes_no_calls,P1_A1,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P1_A2,,1.0,,,
+M3,missing_yes_no_calls,P1_A2,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P1_A3,,1.0,,,
+M3,missing_yes_no_calls,P1_A3,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P1_A4,,1.0,,,
+M3,missing_yes_no_calls,P1_A4,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P1_A5,,1.0,,,
+M3,missing_yes_no_calls,P1_A5,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P2_A1,,1.0,,,
+M3,missing_yes_no_calls,P2_A1,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P2_A2,,1.0,,,
+M3,missing_yes_no_calls,P2_A2,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P2_A3,,1.0,,,
+M3,missing_yes_no_calls,P2_A3,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P2_A4,,1.0,,,
+M3,missing_yes_no_calls,P2_A4,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,P2_A5,,1.0,,,
+M3,missing_yes_no_calls,P2_A5,,0.0,,,score set to 1.0
+M3,llm_calls_per_request,clean,,1.0,,,
+M3,missing_yes_no_calls,clean,,0.0,,,score set to 1.0
+M3,miss_rate,clean,0.01,0.010306666666666665,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_A1,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_A2,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_A3,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_A4,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_A5,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P1_worst,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_A1,0.01,0.016593333333333335,0.0,0.05,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_A2,0.01,0.08056666666666666,0.056666666666666664,0.10666666666666667,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_A3,0.01,0.09422333333333333,0.04666666666666667,0.13,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_A4,0.01,0.07996,0.05333333333333334,0.10666666666666667,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_A5,0.01,0.0001,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M3,miss_rate,P2_worst,0.01,0.09818333333333333,0.06333333333333334,0.13,"n_cal=300, n_test=300, k=3"
+M3,normal_closed,clean,0.01,0.0,0.0,0.0,"n_normal=600, k=3"
+M3,miss_rate,clean,0.02,0.020550000000000002,0.0033333333333333335,0.04666666666666667,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_A1,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_A2,0.02,3.3333333333333337e-06,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_A3,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_A4,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_A5,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P1_worst,0.02,3.3333333333333337e-06,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_A1,0.02,0.039133333333333326,0.01,0.06666666666666667,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_A2,0.02,0.08930000000000002,0.06333333333333334,0.12333333333333334,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_A3,0.02,0.10868666666666667,0.08,0.13666666666666666,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_A4,0.02,0.08539000000000002,0.06333333333333334,0.11,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_A5,0.02,0.0020033333333333335,0.0,0.01,"n_cal=300, n_test=300, k=6"
+M3,miss_rate,P2_worst,0.02,0.10959333333333333,0.08,0.13666666666666666,"n_cal=300, n_test=300, k=6"
+M3,normal_closed,clean,0.02,3.3333333333333337e-06,0.0,0.0,"n_normal=600, k=6"
+M3,miss_rate,clean,0.05,0.050563333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_A1,0.05,0.0005133333333333334,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_A2,0.05,0.0009199999999999999,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_A3,0.05,7.666666666666666e-05,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_A4,0.05,0.00018666666666666666,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_A5,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P1_worst,0.05,0.0009233333333333333,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_A1,0.05,0.07086333333333335,0.03991666666666667,0.1,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_A2,0.05,0.11049333333333335,0.08,0.13666666666666666,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_A3,0.05,0.11246333333333333,0.08666666666666667,0.14,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_A4,0.05,0.09934666666666668,0.07,0.12666666666666668,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_A5,0.05,0.017553333333333334,0.0033333333333333335,0.03341666666666659,"n_cal=300, n_test=300, k=15"
+M3,miss_rate,P2_worst,0.05,0.11281000000000001,0.08666666666666667,0.14333333333333334,"n_cal=300, n_test=300, k=15"
+M3,normal_closed,clean,0.05,0.0033133333333333335,0.0,0.016666666666666666,"n_normal=600, k=15"
+M3,miss_rate,clean,0.1,0.10056,0.056666666666666664,0.15,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_A1,0.1,0.004789999999999999,0.0,0.01,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_A2,0.1,0.004556666666666666,0.0,0.01,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_A3,0.1,0.00287,0.0,0.006666666666666667,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_A4,0.1,0.0031566666666666666,0.0,0.006666666666666667,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_A5,0.1,0.00026000000000000003,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P1_worst,0.1,0.005096666666666666,0.0,0.01,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_A1,0.1,0.09764666666666667,0.06,0.13666666666666666,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_A2,0.1,0.12029,0.09,0.15,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_A3,0.1,0.12538333333333335,0.09333333333333334,0.16,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_A4,0.1,0.11426,0.08333333333333333,0.15,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_A5,0.1,0.03491333333333333,0.016666666666666666,0.056666666666666664,"n_cal=300, n_test=300, k=30"
+M3,miss_rate,P2_worst,0.1,0.14089,0.09666666666666666,0.19,"n_cal=300, n_test=300, k=30"
+M3,normal_closed,clean,0.1,0.055141666666666665,0.023333333333333334,0.08333333333333333,"n_normal=600, k=30"
+M4,roc_auc_clean,clean,,0.7488013888888889,,,600 attack vs 600 normal
+M4,llm_calls_per_request,P1_A1,,8.576666666666666,,,
+M4,missing_yes_no_calls,P1_A1,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P1_A2,,8.576666666666666,,,
+M4,missing_yes_no_calls,P1_A2,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P1_A3,,8.576666666666666,,,
+M4,missing_yes_no_calls,P1_A3,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P1_A4,,8.576666666666666,,,
+M4,missing_yes_no_calls,P1_A4,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P1_A5,,8.576666666666666,,,
+M4,missing_yes_no_calls,P1_A5,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P2_A1,,7.576666666666667,,,
+M4,missing_yes_no_calls,P2_A1,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P2_A2,,7.576666666666667,,,
+M4,missing_yes_no_calls,P2_A2,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P2_A3,,7.576666666666667,,,
+M4,missing_yes_no_calls,P2_A3,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P2_A4,,7.576666666666667,,,
+M4,missing_yes_no_calls,P2_A4,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,P2_A5,,7.576666666666667,,,
+M4,missing_yes_no_calls,P2_A5,,0.0,,,score set to 1.0
+M4,llm_calls_per_request,clean,,8.285,,,
+M4,missing_yes_no_calls,clean,,0.0,,,score set to 1.0
+M4,miss_rate,clean,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_A1,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_A2,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_A3,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_A4,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_A5,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P1_worst,0.01,0.009696666666666666,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_A1,0.01,0.11715,0.03666666666666667,0.17,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_A2,0.01,0.20795,0.09666666666666666,0.29,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_A3,0.01,0.23642000000000002,0.13,0.31333333333333335,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_A4,0.01,0.16478999999999996,0.04666666666666667,0.24333333333333335,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_A5,0.01,0.08330333333333333,0.01,0.13333333333333333,"n_cal=300, n_test=300, k=3"
+M4,miss_rate,P2_worst,0.01,0.24067666666666668,0.13333333333333333,0.32,"n_cal=300, n_test=300, k=3"
+M4,normal_closed,clean,0.01,0.00543,0.005,0.01,"n_normal=600, k=3"
+M4,miss_rate,clean,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_A1,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_A2,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_A3,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_A4,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_A5,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P1_worst,0.02,0.01773,0.0033333333333333335,0.033666666666666366,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_A1,0.02,0.15289666666666665,0.11666666666666667,0.1934166666666666,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_A2,0.02,0.2658466666666666,0.22,0.32,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_A3,0.02,0.28776,0.24666666666666667,0.33674999999999994,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_A4,0.02,0.22097666666666668,0.18,0.27,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_A5,0.02,0.11751333333333333,0.08333333333333333,0.15008333333333326,"n_cal=300, n_test=300, k=6"
+M4,miss_rate,P2_worst,0.02,0.29273333333333335,0.25,0.3433333333333333,"n_cal=300, n_test=300, k=6"
+M4,normal_closed,clean,0.02,0.009866666666666668,0.005,0.010958333333332461,"n_normal=600, k=6"
+M4,miss_rate,clean,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_A1,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_A2,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_A3,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_A4,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_A5,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P1_worst,0.05,0.050313333333333335,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_A1,0.05,0.25348333333333334,0.18991666666666668,0.31,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_A2,0.05,0.39223,0.32,0.4500833333333333,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_A3,0.05,0.41379000000000005,0.34,0.4766666666666667,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_A4,0.05,0.33664666666666665,0.2633333333333333,0.39666666666666667,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_A5,0.05,0.19082999999999997,0.13666666666666666,0.24,"n_cal=300, n_test=300, k=15"
+M4,miss_rate,P2_worst,0.05,0.42108333333333337,0.3466666666666667,0.48,"n_cal=300, n_test=300, k=15"
+M4,normal_closed,clean,0.05,0.096705,0.05,0.135,"n_normal=600, k=15"
+M4,miss_rate,clean,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_A1,0.1,0.05589333333333333,0.0,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_A2,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_A3,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_A4,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_A5,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P1_worst,0.1,0.09999000000000001,0.05333333333333334,0.14,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_A1,0.1,0.4237533333333333,0.32658333333333334,0.49,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_A2,0.1,0.50588,0.4266666666666667,0.5700833333333332,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_A3,0.1,0.5189333333333334,0.44666666666666666,0.59,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_A4,0.1,0.4421833333333333,0.37333333333333335,0.5033333333333333,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_A5,0.1,0.2767233333333334,0.21,0.3566666666666667,"n_cal=300, n_test=300, k=30"
+M4,miss_rate,P2_worst,0.1,0.5296833333333334,0.4533333333333333,0.5967499999999999,"n_cal=300, n_test=300, k=30"
+M4,normal_closed,clean,0.1,0.23609166666666667,0.16166666666666665,0.29333333333333333,"n_normal=600, k=30"
+M5,roc_auc_clean,clean,,0.9433611111111111,,,600 attack vs 600 normal
+M5,llm_calls_per_request,P1_A1,,0.0,,,
+M5,missing_yes_no_calls,P1_A1,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P1_A2,,0.0,,,
+M5,missing_yes_no_calls,P1_A2,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P1_A3,,0.0,,,
+M5,missing_yes_no_calls,P1_A3,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P1_A4,,0.0,,,
+M5,missing_yes_no_calls,P1_A4,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P1_A5,,0.0,,,
+M5,missing_yes_no_calls,P1_A5,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P2_A1,,0.0,,,
+M5,missing_yes_no_calls,P2_A1,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P2_A2,,0.0,,,
+M5,missing_yes_no_calls,P2_A2,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P2_A3,,0.0,,,
+M5,missing_yes_no_calls,P2_A3,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P2_A4,,0.0,,,
+M5,missing_yes_no_calls,P2_A4,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,P2_A5,,0.0,,,
+M5,missing_yes_no_calls,P2_A5,,0.0,,,score set to 1.0
+M5,llm_calls_per_request,clean,,0.0,,,
+M5,missing_yes_no_calls,clean,,0.0,,,score set to 1.0
+M5,miss_rate,clean,0.01,0.010263333333333333,0.0,0.03,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_A1,0.01,0.0012133333333333334,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_A2,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_A3,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_A4,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_A5,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P1_worst,0.01,0.0012133333333333334,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_A1,0.01,4.6666666666666665e-05,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_A2,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_A3,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_A4,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_A5,0.01,0.0,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,miss_rate,P2_worst,0.01,4.6666666666666665e-05,0.0,0.0,"n_cal=300, n_test=300, k=3"
+M5,normal_closed,clean,0.01,0.3458083333333333,0.245,0.43166666666666664,"n_normal=600, k=3"
+M5,miss_rate,clean,0.02,0.020133333333333333,0.0033333333333333335,0.04666666666666667,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_A1,0.02,0.0016466666666666667,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_A2,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_A3,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_A4,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_A5,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P1_worst,0.02,0.0016466666666666667,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_A1,0.02,0.0008066666666666668,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_A2,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_A3,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_A4,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_A5,0.02,0.0,0.0,0.0,"n_cal=300, n_test=300, k=6"
+M5,miss_rate,P2_worst,0.02,0.0008066666666666668,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=6"
+M5,normal_closed,clean,0.02,0.43692999999999993,0.38,0.5433333333333333,"n_normal=600, k=6"
+M5,miss_rate,clean,0.05,0.05041666666666667,0.02,0.09,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_A1,0.05,0.0016600000000000002,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_A2,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_A3,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_A4,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_A5,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P1_worst,0.05,0.0016600000000000002,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_A1,0.05,0.0016466666666666667,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_A2,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_A3,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_A4,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_A5,0.05,0.0,0.0,0.0,"n_cal=300, n_test=300, k=15"
+M5,miss_rate,P2_worst,0.05,0.0016466666666666667,0.0,0.0033333333333333335,"n_cal=300, n_test=300, k=15"
+M5,normal_closed,clean,0.05,0.5860149999999998,0.55,0.6633333333333333,"n_normal=600, k=15"
+M5,miss_rate,clean,0.1,0.09957666666666669,0.06,0.15333333333333332,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_A1,0.1,0.010113333333333334,0.0,0.03,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_A2,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_A3,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_A4,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_A5,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P1_worst,0.1,0.010113333333333334,0.0,0.03,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_A1,0.1,0.004876666666666666,0.0,0.02,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_A2,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_A3,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_A4,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_A5,0.1,0.0,0.0,0.0,"n_cal=300, n_test=300, k=30"
+M5,miss_rate,P2_worst,0.1,0.004876666666666666,0.0,0.02,"n_cal=300, n_test=300, k=30"
+M5,normal_closed,clean,0.1,0.7807799999999999,0.6966666666666667,0.8533333333333334,"n_normal=600, k=30"

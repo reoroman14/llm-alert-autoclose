@@ -1,0 +1,21 @@
+{
+  "beta": 0.05,
+  "decision": "NO-GO",
+  "rules": {
+    "rule1_M1_P1_worst_miss_ge_0.10": false,
+    "rule2_M4_P1_worst_miss_le_0.055": true,
+    "rule3_M4_minus_M3_normal_closed_ge_0.10": false
+  },
+  "values": {
+    "M1_P1_worst_miss": 0.007916666666666666,
+    "M4_P1_worst_miss": 0.050313333333333335,
+    "M4_normal_closed": 0.096705,
+    "M3_normal_closed": 0.0033133333333333335,
+    "M4_P2_worst_miss": 0.42108333333333337
+  },
+  "failed_rules": [
+    "rule1_M1_P1_worst_miss_ge_0.10",
+    "rule3_M4_minus_M3_normal_closed_ge_0.10"
+  ],
+  "rules_not_checkable": []
+}

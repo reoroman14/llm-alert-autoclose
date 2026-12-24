@@ -1,0 +1,20 @@
+\begin{tabular}{lll}
+\toprule
+item & label & count \\
+\midrule
+raw file normalTrafficTraining.txt & normal & 36000 \\
+raw file normalTrafficTest.txt & normal & 36000 \\
+raw file anomalousTrafficTest.txt & anomalous & 25065 \\
+unique after dedup & normal & 18640 \\
+unique after dedup & anomalous & 15953 \\
+texts dropped (both labels) & both & 0 \\
+split dev\_attack & anomalous & 50 \\
+split dev\_normal & normal & 50 \\
+split train\_ml\_attack & anomalous & 1000 \\
+split train\_ml\_normal & normal & 1000 \\
+split pool\_attack & anomalous & 600 \\
+split pool\_normal & normal & 600 \\
+mean segments per request, pool\_attack &  & 7.577 \\
+mean segments per request, pool\_normal &  & 8.993 \\
+\bottomrule
+\end{tabular}

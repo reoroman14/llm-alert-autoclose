@@ -1,0 +1,15 @@
+item,label,count
+raw file normalTrafficTraining.txt,normal,36000
+raw file normalTrafficTest.txt,normal,36000
+raw file anomalousTrafficTest.txt,anomalous,25065
+unique after dedup,normal,18640
+unique after dedup,anomalous,15953
+texts dropped (both labels),both,0
+split dev_attack,anomalous,50
+split dev_normal,normal,50
+split train_ml_attack,anomalous,1000
+split train_ml_normal,normal,1000
+split pool_attack,anomalous,600
+split pool_normal,normal,600
+"mean segments per request, pool_attack",,7.577
+"mean segments per request, pool_normal",,8.993

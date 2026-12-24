@@ -1,0 +1,24 @@
+# Python and tools
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+# Local working folders
+tmp/
+cache/
+logs/
+# Datasets and rebuilt request text (never committed)
+data/raw/
+data/splits.jsonl
+data/candidates.jsonl
+data/sets_stage2.jsonl
+data/pool_normal_queue.jsonl
+data/human_check_100.csv
+data/normal_review.csv
+data/review_marks_*.txt
+earlier_tests/task2/data/splits.jsonl
+*.csv.gz
+# Documents
+*.docx

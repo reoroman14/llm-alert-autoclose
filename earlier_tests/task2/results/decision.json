@@ -1,0 +1,17 @@
+{
+  "beta": 0.05,
+  "decision": "GO",
+  "rules": {
+    "rule1_M1_P1_worst_miss_ge_0.10": true,
+    "rule2_M4_P1_worst_miss_le_0.055": true,
+    "rule3_M4_minus_M3_normal_closed_ge_0.10": true
+  },
+  "values": {
+    "M1_P1_worst_miss": 0.7289733333333334,
+    "M4_P1_worst_miss": 0.049203333333333335,
+    "M4_normal_closed": 0.26497333333333334,
+    "M3_normal_closed": 0.02645,
+    "M4_P2_worst_miss": 0.8115066666666667
+  },
+  "failed_rules": []
+}

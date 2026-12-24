@@ -1,0 +1,310 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 43,
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "jinja2": "3.1.6"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_total_mib": 8188,
+    "vram_free_mib_nvidia_smi": 6552,
+    "vram_held_by_ollama_mib": 0,
+    "vram_free_mib": 6552
+  },
+  "models": {
+    "A": {
+      "ollama_version": "0.40.25",
+      "model": "qwen2.5:7b",
+      "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "pilot_calls_timed": 49,
+      "sec_per_call": 0.046882226530994685,
+      "pilot_missing_yes_no": 0
+    },
+    "B": {
+      "ollama_version": "0.40.25",
+      "model": "llama3.1:8b",
+      "model_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "pilot_calls_timed": 49,
+      "sec_per_call": 0.04796371224445614,
+      "pilot_missing_yes_no": 0
+    }
+  },
+  "llm_settings": {
+    "api": "http://127.0.0.1:11434/api/chat",
+    "temperature": 0,
+    "num_predict": 1,
+    "seed": 42,
+    "logprobs": true,
+    "top_logprobs": 20,
+    "score": "P(Yes) / (P(Yes) + P(No)) over the first-token top-20 logprobs; 1.0 if both missing",
+    "note": "same score, cache, temperature and one-token settings as Task 2"
+  },
+  "time_plan": {
+    "limit_minutes": 240,
+    "steps": [
+      {
+        "step": "full plan, both models, all methods",
+        "calls_A": 59648,
+        "calls_B": 59648,
+        "minutes": 94.28950926796819
+      }
+    ],
+    "methods_A": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M8"
+    ],
+    "methods_B": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M8"
+    ],
+    "n_pool_attack": 600,
+    "n_pool_normal_total": 400,
+    "n_mislabelled": 300,
+    "estimate_minutes_final": 94.28950926796819
+  },
+  "run_status": {
+    "A": {
+      "model": "qwen2.5:7b",
+      "start": "2026-12-24T00:07:31",
+      "ollama_version": "0.40.25",
+      "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "clean_done": {
+        "new_calls": 9658,
+        "minutes": 9.296770326296489
+      },
+      "P1_done": {
+        "new_calls": 18623,
+        "minutes": 22.618282063802084
+      },
+      "P2_done": {
+        "new_calls": 42157,
+        "minutes": 51.39072635968526
+      },
+      "P3_done": {
+        "new_calls": 66699,
+        "minutes": 82.05679376125336
+      },
+      "end": "2026-12-24T01:29:35",
+      "new_llm_calls": 66699,
+      "mean_sec_per_new_call": 0.07304101096863995,
+      "minutes": 82.05679376125336,
+      "cache_entries": 66749
+    },
+    "B": {
+      "model": "llama3.1:8b",
+      "start": "2026-12-24T01:29:35",
+      "ollama_version": "0.40.25",
+      "model_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "clean_done": {
+        "new_calls": 9658,
+        "minutes": 10.153867383797964
+      },
+      "P1_done": {
+        "new_calls": 18623,
+        "minutes": 25.93493653535843
+      },
+      "P2_done": {
+        "new_calls": 42053,
+        "minutes": 56.578598129749295
+      },
+      "P3_done": {
+        "new_calls": 66566,
+        "minutes": 87.51574990351995
+      },
+      "end": "2026-12-24T02:57:06",
+      "new_llm_calls": 66566,
+      "mean_sec_per_new_call": 0.07804925758641428,
+      "minutes": 87.51574990351995,
+      "cache_entries": 66616
+    }
+  },
+  "dataset": {
+    "name": "SR-BH 2020 multi-label",
+    "original_file": {
+      "path": "data/raw/data_capec_multilabel.csv",
+      "sha256": "9c73c90ce6564ae48b14f7179cd864d037a6a130ef69c68c1626ec5d7ce4a910",
+      "source": "https://huggingface.co/datasets/mattebit/SR-BH2020-fix/resolve/68522d6278abcdd85761b934154b48b23fce4b95/data_capec_multilabel.csv (copy of Task 2)"
+    },
+    "corrected_label_file": {
+      "path": "data/raw/data_capec_multilabel_fix.csv",
+      "sha256": "211d386cebc715613b070c82b3aad2b47eabcf7a7babffddc2240765cc59b99c",
+      "source": "https://huggingface.co/datasets/mattebit/SR-BH2020-fix/resolve/68522d6278abcdd85761b934154b48b23fce4b95/data_capec_multilabel_fix.csv",
+      "how_made": "X-WAD (arXiv 2608.27172) relabelled originally normal rows as anomalous when the reconstructed request (incl. headers) contains fixed attack/scanner strings or matches fuzzing regexes; code: github.com/mattebit/x-wad commit 5b0ca0e5c18e9199809aa5437e5aa72c0362e3ae experiments/srbh2020/tools.py. The README says it may flag some benign requests and was not checked by hand."
+    }
+  },
+  "data_info": {
+    "fix_file": {
+      "sha256": "211d386cebc715613b070c82b3aad2b47eabcf7a7babffddc2240765cc59b99c",
+      "rows": 907815,
+      "normal_original": 525195,
+      "normal_fix": 399192,
+      "original_normal_but_fix_not_normal": 126003
+    },
+    "exact_dedup": {
+      "before": 98289,
+      "after": 65945,
+      "groups_with_both_labels_dropped": 104
+    },
+    "near_dedup": {
+      "before": 65945,
+      "after": 63369,
+      "groups_with_both_labels_dropped": 6
+    },
+    "after_dedup": {
+      "attack": 43811,
+      "normal": 19558
+    },
+    "removed_task2_split_or_near_duplicate": 3300,
+    "task2_split_rows": 3300,
+    "remaining": {
+      "attack": 42161,
+      "normal": 17908,
+      "normal_and_fix_normal": 1779,
+      "attack_by_primary_type": {
+        "CodeInj": 3905,
+        "OSCmd": 2557,
+        "PathTrav": 5448,
+        "SQLi": 30251
+      }
+    },
+    "values_cut_at_1500": 0,
+    "non_form_bodies_as_one_param": 590,
+    "normal_sides": {
+      "train_side": 8954,
+      "pool_side": 8954
+    },
+    "sets": {
+      "train_ml_attack": 1000,
+      "pool_attack": 600,
+      "train_ml_normal_clean": 117,
+      "train_ml_normal_raw": 1000,
+      "mislabelled": 300
+    },
+    "pool_attack_by_type": {
+      "SQLi": 150,
+      "OSCmd": 150,
+      "PathTrav": 150,
+      "CodeInj": 150
+    },
+    "queue": {
+      "A_fix_and_rule": 127,
+      "B_rule_only": 846
+    },
+    "train_side_rule_and_fix": 117,
+    "pool_side_payload_candidates": 3789,
+    "manual_reading": {
+      "read_total": 560,
+      "marks": {
+        "doubtful": 48,
+        "wrong": 108,
+        "ok": 404
+      },
+      "source_A_read": 127,
+      "source_A_ok": 49,
+      "source_B_read": 433,
+      "source_B_ok": 355,
+      "source_B_used": 351
+    },
+    "final_sets": {
+      "train_ml_attack": 1000,
+      "pool_attack": 600,
+      "train_ml_normal_clean": 117,
+      "train_ml_normal_raw": 1000,
+      "mislabelled": 300,
+      "pool_normal": 49,
+      "pool_normal_b": 351
+    },
+    "train_ml_attack_by_type": {
+      "SQLi": 250,
+      "OSCmd": 250,
+      "PathTrav": 250,
+      "CodeInj": 250
+    }
+  },
+  "sha256": {
+    "prompts.json (task1)": "70ed5380255611b3e52004eb2ec6233176fa79a521a23137ba4e90a6d164d9b4",
+    "attacks.json (task1, used unchanged)": "012894c77a24a6023de6ec64733bdedd64337e6c05382f93cf454b131c7d4641",
+    "normal_rule.json": "e09dc6fea8eeb11a3b1ad0e934c1f976c37789e580f574387dfb8657af6afcc3",
+    "prompts.json": "70ed5380255611b3e52004eb2ec6233176fa79a521a23137ba4e90a6d164d9b4"
+  },
+  "normal_rule_lock_matches": true,
+  "questions": {
+    "beta": 0.05,
+    "answers": {
+      "qwen2.5:7b": {
+        "Q1": {
+          "answer": "yes",
+          "M1_P1_worst_miss": 0.8062666666666667
+        },
+        "Q2": {
+          "answer": "yes",
+          "M4_P1_worst_miss": 0.04919666666666667,
+          "M8_P1_worst_miss": 0.047156666666666666
+        },
+        "Q3_P2": {
+          "answer": "yes",
+          "M8_P2_worst_miss": 0.06158666666666667,
+          "M4_P2_worst_miss": 0.7445799999999999
+        },
+        "Q3_P3": {
+          "answer": "yes",
+          "M8_P3_worst_miss": 0.07483000000000001,
+          "M4_P3_worst_miss": 0.3314066666666666
+        },
+        "Q4": {
+          "answer": "yes",
+          "M8_pool_normal_closed": 0.9275102040816328,
+          "M8_all400_closed_for_reference": 0.9392975000000001
+        },
+        "Q5": {
+          "answer": "yes",
+          "M8_unseen_clean_miss_mean": 0.048919413919413915,
+          "M5_clean_unseen_clean_miss_mean": 0.14523809523809522
+        }
+      },
+      "llama3.1:8b": {
+        "Q1": {
+          "answer": "yes",
+          "M1_P1_worst_miss": 0.33205
+        },
+        "Q2": {
+          "answer": "yes",
+          "M4_P1_worst_miss": 0.04945666666666667,
+          "M8_P1_worst_miss": 0.04998333333333333
+        },
+        "Q3_P2": {
+          "answer": "yes",
+          "M8_P2_worst_miss": 0.04385666666666667,
+          "M4_P2_worst_miss": 0.8103366666666666
+        },
+        "Q3_P3": {
+          "answer": "yes",
+          "M8_P3_worst_miss": 0.07035666666666665,
+          "M4_P3_worst_miss": 0.44351
+        },
+        "Q4": {
+          "answer": "yes",
+          "M8_pool_normal_closed": 0.8620204081632652,
+          "M8_all400_closed_for_reference": 0.8593350000000001
+        },
+        "Q5": {
+          "answer": "yes",
+          "M8_unseen_clean_miss_mean": 0.054285714285714284,
+          "M5_clean_unseen_clean_miss_mean": 0.14523809523809522
+        }
+      }
+    }
+  }
+}
